@@ -30,6 +30,7 @@ public class SubCommandExample implements Runnable {
         public void run() {
             System.out.println("执行查询命令");
         }
+
     }
 
     public static void main(String[] args) {
